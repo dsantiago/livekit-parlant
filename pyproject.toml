@@ -1,0 +1,16 @@
+[project]
+name = "parlant-livekit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "livekit-agents[elevenlabs,openai,silero,turn-detector]>=1.3.3",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "parlant>=3.1.0a1",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.uv.sources]
+parlant = { git = "https://github.com/emcie-co/parlant" }
